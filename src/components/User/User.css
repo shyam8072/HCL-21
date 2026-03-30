@@ -1,0 +1,288 @@
+/* Home Page Styles */
+.home-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding-top: 20px;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.hero-section h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.hero-section p {
+  font-size: 18px;
+}
+
+/* Hotel Card Styles */
+.hotel-card {
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hotel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.location {
+  color: #667eea;
+  font-weight: 500;
+  margin-bottom: 10px !important;
+}
+
+.rating-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rating-stars {
+  font-size: 16px;
+}
+
+.rating-value {
+  font-size: 14px;
+  color: #666;
+}
+
+.description {
+  color: #666;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.facilities-section {
+  margin-top: 15px;
+}
+
+.facilities-title {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.facilities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.facility-badge,
+.amenity-badge {
+  background: #e3f2fd;
+  color: #667eea;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  border: 1px solid #667eea;
+}
+
+.amenity-badge {
+  background: #f3e5f5;
+  color: #764ba2;
+  border-color: #764ba2;
+}
+
+.amenity-badge-sm {
+  background: #f3e5f5;
+  color: #764ba2;
+  padding: 3px 6px;
+  border-radius: 15px;
+  font-size: 11px;
+  border: 1px solid #764ba2;
+  display: inline-block;
+}
+
+/* Search Filter Styles */
+.search-filter-card,
+.room-filter-card {
+  position: sticky;
+  top: 20px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px 12px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Hotel Details Styles */
+.hotel-details-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+.hotel-header {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.hotel-header .card-title {
+  font-size: 32px;
+  color: #333;
+  margin: 0;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.details-grid h5 {
+  color: #667eea;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.rooms-section {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+}
+
+.rooms-section h2 {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Room Card Styles */
+.room-card {
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.availability-section {
+  margin: 10px 0;
+}
+
+.price-per-night {
+  font-size: 18px;
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 10px;
+}
+
+.amenities-section {
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.amenities-checkbox-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.form-check {
+  margin-bottom: 8px;
+}
+
+.form-check-input {
+  border-color: #667eea;
+}
+
+.form-check-input:checked {
+  background-color: #667eea;
+  border-color: #667eea;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 32px;
+  }
+
+  .hero-section p {
+    font-size: 16px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-filter-card,
+  .room-filter-card {
+    position: static;
+    margin-bottom: 20px;
+  }
+
+  .rooms-section {
+    padding: 20px;
+  }
+}
+
+/* Button Styles */
+.btn-primary {
+  background: #667eea;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 12px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-outline-secondary {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.btn-outline-secondary:hover {
+  background: #667eea;
+  border-color: #667eea;
+  color: white;
+}
